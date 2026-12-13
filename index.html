@@ -225,6 +225,62 @@ setTimeout(done,6000)})();
 </section>
 
 <style>
+.couple{background:linear-gradient(#FFF8DC,#FFF3C4 50%,#FFF8DC);padding:40px 18px 48px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:620px;margin:22px auto 0}
+.pair img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#FFFDF0;border:3px solid #DDB04A;padding:5px;border-radius:999px 999px 16px 16px;box-shadow:0 14px 28px #7a4a0033}
+.pair figure:last-child img{object-position:35% 50%}
+.pair b{display:block;margin-top:12px;font:400 21px/1.35 Mar,Georgia,serif;color:var(--sindoor);text-wrap:balance}
+.couple h2.more{margin-top:48px}
+.album{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;padding-bottom:22px}
+.shot{display:block;padding:6px;background:#FFFDF0;border:2px solid #DDB04A;border-radius:14px;box-shadow:0 10px 22px #7a4a002e;cursor:zoom-in}
+.shot:nth-child(even){translate:0 22px}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:9px}
+@media (min-width:760px){.album{grid-template-columns:repeat(4,1fr);gap:18px}.couple{padding:56px 56px 64px}}
+#viewer{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#1d0b05f2}
+#viewer[open]{display:grid;place-items:center}
+#viewer::backdrop{background:#1d0b05}
+#viewer img{max-width:calc(100% - 24px);max-height:calc(100% - 130px);border-radius:12px;border:3px solid #DDB04A}
+#viewer button{position:absolute;width:48px;height:48px;border-radius:50%;border:2px solid #E6C164;background:#FFF8DC;color:var(--sindoor);font:400 28px/1 Mar,serif;cursor:pointer}
+#viewer .x{top:max(14px,env(safe-area-inset-top));right:14px}
+#viewer .p,#viewer .n{bottom:max(16px,env(safe-area-inset-bottom))}
+#viewer .p{left:calc(50% - 62px)}#viewer .n{left:calc(50% + 14px)}
+</style>
+<section class="couple">
+  <h2 data-hi="वर-वधू">The bride and groom</h2>
+  <div class="pair">
+    <figure><img src="img/photo/bride.webp" width="600" height="600" loading="lazy" alt="Dr. K N Sridevi, the bride"><figcaption><b data-hi="डॉ. के. एन. श्रीदेवी">Dr. K N Sridevi</b></figcaption></figure>
+    <figure><img src="img/photo/groom.webp" width="600" height="600" loading="lazy" alt="Dr. Govind Dangi, the groom"><figcaption><b data-hi="डॉ. गोविन्द दांगी">Dr. Govind Dangi</b></figcaption></figure>
+  </div>
+  <h2 class="more" data-hi="साथ के पल">Moments together</h2>
+  <div class="album">
+    <button type="button" class="shot"><img src="img/photo/night.webp" width="760" height="950" loading="lazy" style="object-position:50% 30%" alt="Smiling together one evening"></button>
+    <button type="button" class="shot"><img src="img/photo/hills.webp" width="760" height="951" loading="lazy" style="object-position:50% 30%" alt="Standing together in the hills"></button>
+    <button type="button" class="shot"><img src="img/photo/garden.webp" width="760" height="950" loading="lazy" style="object-position:50% 30%" alt="Together under a tree"></button>
+    <button type="button" class="shot"><img src="img/photo/outing.webp" width="1024" height="682" loading="lazy" style="object-position:55% 50%" alt="Together on an outing"></button>
+    <button type="button" class="shot"><img src="img/photo/bouquet.webp" width="760" height="950" loading="lazy" style="object-position:50% 30%" alt="Holding a bouquet together at a ceremony"></button>
+    <button type="button" class="shot"><img src="img/photo/tilak.webp" width="760" height="951" loading="lazy" style="object-position:50% 30%" alt="The tilak at a ceremony"></button>
+    <button type="button" class="shot"><img src="img/photo/lawn.webp" width="768" height="1024" loading="lazy" style="object-position:50% 30%" alt="On a sunny lawn"></button>
+    <button type="button" class="shot"><img src="img/photo/cafe.webp" width="817" height="1024" loading="lazy" style="object-position:50% 30%" alt="At a cafe table"></button>
+  </div>
+</section>
+<dialog id="viewer" aria-label="Photo">
+  <img alt="">
+  <button type="button" class="x" aria-label="Close">×</button>
+  <button type="button" class="p" aria-label="Previous photo">‹</button>
+  <button type="button" class="n" aria-label="Next photo">›</button>
+</dialog>
+<script>
+(()=>{const v=document.getElementById('viewer'),big=v.querySelector('img'),all=[...document.querySelectorAll('.shot img')];let k=0,x0=null;
+const show=i=>{k=(i+all.length)%all.length;big.src=all[k].src;big.alt=all[k].alt};
+all.forEach((im,i)=>im.parentNode.addEventListener('click',()=>{show(i);v.showModal()}));
+v.querySelector('.x').onclick=()=>v.close();v.querySelector('.p').onclick=()=>show(k-1);v.querySelector('.n').onclick=()=>show(k+1);
+v.addEventListener('click',e=>{if(e.target===v)v.close()});
+v.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1)});
+v.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+v.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-x0;if(x0!==null&&Math.abs(d)>50)show(k+(d<0?1:-1));x0=null},{passive:true})})();
+</script>
+
+<style>
 .homes{background:linear-gradient(#FFF8DC,#FDEDB4 30%,#FDEDB4 70%,#FFF8CA);padding:40px 22px 44px}
 .home{background:#FFFDF0;border:2px solid #DDB04A;border-radius:180px 180px 20px 20px;padding:9px 9px 18px;box-shadow:0 16px 32px #7a4a0030;margin-top:24px}
 .home img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:170px 170px 12px 12px}
