@@ -5,17 +5,27 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sridevi and Govind Wedding Invitation</title>
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://sridevilovesgovind.vercel.app/">
 <meta property="og:title" content="Sridevi &amp; Govind, 7 February 2027">
 <meta property="og:description" content="Wedding invitation. Uttara Guruvayurappan Temple, Mayur Vihar, Delhi. Muhurtham 10 to 11 AM.">
-<!-- WhatsApp preview: put your website address in place of YOUR-SITE-ADDRESS -->
-<meta property="og:image" content="https://YOUR-SITE-ADDRESS/preview.jpg">
+<meta property="og:image" content="https://sridevilovesgovind.vercel.app/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="1200">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="claude:search" content="An illustrated wedding invitation website in English and Hindi. Carved temple doors open on tap, followed by paintings of both families' home regions, a painted wedding ceremony, a lamp to light for the date, countdown, venue directions, music and RSVP. Light yellow and cream daytime look.">
+<link rel="preload" as="image" href="img/temple.webp">
+<link rel="preload" as="image" href="img/door_l.webp">
+<link rel="preload" as="image" href="img/door_r.webp">
+<link rel="preload" as="image" href="img/left.webp">
+<link rel="preload" as="image" href="img/right.webp">
+<link rel="preload" as="image" href="img/toran.webp">
+<link rel="preload" as="image" href="img/ganesha.webp">
 <style>
+#cover img{color:transparent}
+#cover .stage{transition:opacity .5s}
+#cover.loading .stage{opacity:0;pointer-events:none}
 @font-face{font-family:GV;src:url(font/great-vibes-latin-400-normal.woff2);font-display:swap}
 @font-face{font-family:Mar;src:url(font/marcellus-latin-400-normal.woff2);font-display:swap}
 @font-face{font-family:Muk;src:url(font/mukta-latin-400-normal.woff2);font-display:swap}
@@ -146,6 +156,13 @@ html:lang(hi) .end .script{font-size:clamp(30px,9vw,40px);line-height:1.45}
 <g fill="#FFE3A0"><path d="M36 31l7-5 7 5-7 5zM194 31l7-5 7 5-7 5z"/></g></svg><span data-hi="खोलने के लिए छुएँ">Tap to open</span></button>
   </div>
 </div>
+<script>
+(()=>{const c=document.getElementById('cover');c.classList.add('loading');
+const done=()=>c.classList.remove('loading');
+const t=new Image();t.src='img/toran.webp';
+Promise.all([...c.querySelectorAll('img'),t].map(i=>i.decode().catch(()=>{}))).then(done);
+setTimeout(done,6000)})();
+</script>
 
 <style>
 .side{position:fixed;bottom:0;height:88vh;pointer-events:none;display:none}
