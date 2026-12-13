@@ -14,7 +14,7 @@
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="claude:search" content="An illustrated wedding invitation website in English and Hindi. Carved temple doors open on tap, followed by paintings of both families' home regions, a painted wedding ceremony, a lamp to light for the date, countdown, venue directions, music and a photo album. Light yellow and cream daytime look.">
+<meta name="claude:search" content="An illustrated wedding invitation website in English and Malayalam. Carved temple doors open on tap, followed by paintings of both families' home regions, a painted wedding ceremony, a lamp to light for the date, countdown, venue directions, music and a photo album. Light yellow and cream daytime look.">
 <link rel="preload" as="image" href="img/temple.webp">
 <link rel="preload" as="image" href="img/door_l.webp">
 <link rel="preload" as="image" href="img/door_r.webp">
@@ -54,17 +54,22 @@ section{position:relative;padding:54px 24px}
 .pil::before{top:0;height:22px;background:url(img/pil_cap.webp) 0 0/100% 100%}
 .pil::after{bottom:0;height:34px;background:url(img/pil_base.webp) 0 0/100% 100%}
 .pil.l{left:-7px}.pil.r{right:-7px}
+#lang[lang=ml]{font-family:ML,sans-serif}
 #lang{position:fixed;top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));z-index:32;border:2px solid #E9B949;background:#FFF8DC;color:var(--sindoor);border-radius:999px;padding:3px 14px;font-weight:600;font-size:15px;cursor:pointer;box-shadow:0 4px 12px #5a1a0045}
-@font-face{font-family:RZ;src:url(font/rozha-one-devanagari-400-normal.woff2);unicode-range:U+0900-097F,U+200C-200D;font-display:swap}
-html:lang(hi) :is(h1,h2,h3,.script,.date,.home b,.scroll b,#cover .cv-title p){font-family:RZ,Mar,serif;word-spacing:normal;letter-spacing:0}
-html:lang(hi) #cover .cv-title p.std{font-size:calc(12*var(--u));line-height:1.35;-webkit-text-stroke:0}
-html:lang(hi) #cover .cv-title h1{font-size:calc(10*var(--u));line-height:1.45;-webkit-text-stroke:0}
-html:lang(hi) #cover .cv-title p.for{font-size:calc(4.4*var(--u))}
-html:lang(hi) #cover .cv-title p.d{font:600 calc(4.4*var(--u))/1.6 Muk,sans-serif}
-html:lang(hi) .hero h1{font-size:clamp(32px,9.6vw,44px);line-height:1.4}
-html:lang(hi) .invite .big{font-size:clamp(28px,8.6vw,38px);line-height:1.5}
-html:lang(hi) .scroll h3{font-size:34px;line-height:1.4}
-html:lang(hi) .end .script{font-size:clamp(30px,9vw,40px);line-height:1.45}
+@font-face{font-family:ML;src:url(font/manjari-malayalam-400-normal.woff2);font-weight:400 500;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC;font-display:swap}
+@font-face{font-family:ML;src:url(font/manjari-malayalam-700-normal.woff2);font-weight:600 800;unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC;font-display:swap}
+@font-face{font-family:MLH;src:url(font/gayathri-malayalam-700-normal.woff2);unicode-range:U+0D00-0D7F,U+200C-200D,U+25CC;font-display:swap}
+html:lang(ml) body{font-family:Muk,ML,sans-serif}
+html:lang(ml) :is(h1,h2,h3,.script,.date,.home b,.scroll b,#cover .cv-title p){font-family:MLH,Mar,serif;word-spacing:normal;letter-spacing:0}
+html:lang(ml) #cover .cv-title p.std{font-size:calc(9.6*var(--u));line-height:1.5;-webkit-text-stroke:0}
+html:lang(ml) #cover .cv-title h1{font-size:calc(8.4*var(--u));line-height:1.5;-webkit-text-stroke:0}
+html:lang(ml) #cover .cv-title p.for{font-size:calc(3.9*var(--u))}
+html:lang(ml) #cover .cv-title p.d{font:700 calc(4.1*var(--u))/1.6 ML,sans-serif}
+html:lang(ml) .hero h1{font-size:clamp(25px,7.6vw,38px);line-height:1.5}
+html:lang(ml) .invite .big{font-size:clamp(22px,6.8vw,33px);line-height:1.55}
+html:lang(ml) h2{font-size:25px;line-height:1.5}
+html:lang(ml) .scroll h3{font-size:30px;line-height:1.5}
+html:lang(ml) .end .script{font-size:clamp(27px,8vw,36px);line-height:1.55}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -142,18 +147,18 @@ html:lang(hi) .end .script{font-size:clamp(30px,9vw,40px);line-height:1.45}
     <svg class="birds" viewBox="0 0 100 20" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M6 9q2-3 4 0q2-3 4 0M13 15q1.5-2 3 0q1.5-2 3 0M82 6q2-3 4 0q2-3 4 0M88 13q1.5-2 3 0q1.5-2 3 0"/></svg>
     <div class="cv-title">
       <img class="g" src="img/ganesha.webp" alt="Shri Ganesha">
-      <p class="std script" data-hi="शुभ विवाह">Save the date</p>
+      <p class="std script" data-ml="ശുഭ വിവാഹം">Save the date</p>
       <svg class="orn" viewBox="0 0 200 32" aria-hidden="true"><defs><linearGradient id="og" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="32"><stop stop-color="#E7B64A"/><stop offset="1" stop-color="#8A540A"/></linearGradient></defs>
 <g fill="none" stroke="url(#og)" stroke-width="1.7" stroke-linecap="round"><path d="M100 24C86 24 80 15 66 15C52 15 48 25 37 24C28 23 27 13 35 13C41 13 42 20 36 20 M66 15C62 8 52 7 48 12 M37 24C26 27 14 22 4 18"/><path d="M100 24C86 24 80 15 66 15C52 15 48 25 37 24C28 23 27 13 35 13C41 13 42 20 36 20 M66 15C62 8 52 7 48 12 M37 24C26 27 14 22 4 18" transform="translate(200 0) scale(-1 1)"/></g>
 <g fill="url(#og)"><path d="M100 2C106 9 107 17 100 25C93 17 94 9 100 2Z"/><path d="M97 25C87 23 83 17 83 9C91 11 97 16 97 25Z"/><path d="M103 25C113 23 117 17 117 9C109 11 103 16 103 25Z"/><path d="M95 27C86 29 78 25 74 20C82 18 90 20 95 27Z"/><path d="M105 27C114 29 122 25 126 20C118 18 110 20 105 27Z"/><circle cx="100" cy="29.5" r="2.2"/><circle cx="4" cy="18" r="2"/><circle cx="196" cy="18" r="2"/></g></svg>
-      <p class="for" data-hi="आप सादर आमंत्रित हैं">for our wedding</p>
-      <h1 class="script" data-hi="श्रीदेवी &amp; गोविन्द">Sridevi &amp; Govind</h1>
-      <p class="d" data-hi="रविवार, 7 फ़रवरी 2027">Sunday, 7 February 2027</p>
+      <p class="for" data-ml="സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു">for our wedding</p>
+      <h1 class="script" data-ml="ശ്രീദേവി &amp; ഗോവിന്ദ്">Sridevi &amp; Govind</h1>
+      <p class="d" data-ml="ഞായർ, 7 ഫെബ്രുവരി 2027">Sunday, 7 February 2027</p>
     </div>
     <button class="btn" id="openBtn"><svg viewBox="0 0 244 62" aria-hidden="true"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#B0272A"/><stop offset="1" stop-color="#6E0B0E"/></linearGradient><linearGradient id="au" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFEBA6"/><stop offset=".55" stop-color="#D4A037"/><stop offset="1" stop-color="#8A5A0E"/></linearGradient></defs>
 <path d="M34 4H210C212 14 219 18 228 18C228 25 233 29 241 31C233 33 228 37 228 44C219 44 212 48 210 58H34C32 48 25 44 16 44C16 37 11 33 3 31C11 29 16 25 16 18C25 18 32 14 34 4Z" fill="url(#bg)" stroke="url(#au)" stroke-width="4" stroke-linejoin="round"/>
 <path d="M39 10H205C208 19 214 23 222 23C223 27 226 29 231 31C226 33 223 35 222 39C214 39 208 43 205 52H39C36 43 30 39 22 39C21 35 18 33 13 31C18 29 21 27 22 23C30 23 36 19 39 10Z" fill="none" stroke="#F3C76A" stroke-width="1.2"/>
-<g fill="#FFE3A0"><path d="M36 31l7-5 7 5-7 5zM194 31l7-5 7 5-7 5z"/></g></svg><span data-hi="खोलने के लिए छुएँ">Tap to open</span></button>
+<g fill="#FFE3A0"><path d="M36 31l7-5 7 5-7 5zM194 31l7-5 7 5-7 5z"/></g></svg><span data-ml="തുറക്കാൻ തൊടൂ">Tap to open</span></button>
   </div>
 </div>
 <script>
@@ -170,10 +175,10 @@ setTimeout(done,6000)})();
 @media (min-width:1240px){.side{display:block;max-width:calc(50vw - 450px);object-fit:contain;object-position:bottom}}
 #music{position:fixed;right:14px;bottom:max(14px,env(safe-area-inset-bottom));z-index:20;width:46px;height:46px;border-radius:50%;border:2px solid #E9B949;background:#8E1618;color:#FFF1C2;font-size:21px;cursor:pointer;display:none}
 </style>
-<button id="lang" lang="hi">हिन्दी</button>
+<button id="lang" lang="ml">മലയാളം</button>
 <img class="side l" src="img/left.webp" alt=""><img class="side r" src="img/right.webp" alt="">
 <button id="music" aria-label="Pause music" aria-pressed="true">♫</button>
-<audio id="tune" src="img/nadaswaram.mp3" loop preload="metadata"></audio>
+<audio id="tune" src="img/tune.mp3" loop preload="metadata"></audio>
 
 <main>
 <style>
@@ -188,8 +193,8 @@ setTimeout(done,6000)})();
 <section class="hero">
   <img class="frieze" src="img/frieze.webp" alt="">
   <div class="intro">
-    <p class="om">॥ ॐ श्री गणेशाय नमः ॥</p>
-    <h1 class="script"><span data-hi="डॉ. के. एन. श्रीदेवी">Dr. <b class="ini">K N</b> Sridevi</span><span class="amp">&amp;</span><span data-hi="डॉ. गोविन्द दांगी">Dr. Govind Dangi</span></h1>
+    <p class="om" data-ml="॥ ഓം ശ്രീ ഗണേശായ നമഃ ॥">॥ ॐ श्री गणेशाय नमः ॥</p>
+    <h1 class="script"><span data-ml="ഡോ. കെ. എൻ. ശ്രീദേവി">Dr. <b class="ini">K N</b> Sridevi</span><span class="amp">&amp;</span><span data-ml="ഡോ. ഗോവിന്ദ് ഡാംഗി">Dr. Govind Dangi</span></h1>
   </div>
   <img class="scene" src="img/ceremony.webp" width="674" height="1194" alt="Illustration of a Kerala wedding ceremony in front of a temple, with family and musicians">
 </section>
@@ -210,16 +215,16 @@ setTimeout(done,6000)})();
   <i class="pil l"></i><i class="pil r"></i>
   <div class="body">
     <img class="g" src="img/ganesha.webp" alt="">
-    <p class="lead" data-hi="आपके स्नेह और साथ से हमारा जीवन धन्य हुआ है">For having blessed our lives with the joy of knowing you</p>
-    <p data-hi="हम">We</p>
-    <h3 data-hi="श्रीमती मंजुला बी. एवं<br>श्री के. नारायणन कुट्टी">Mrs. Manjula B &amp;<br>Mr. K Narayanan Kutty</h3>
-    <address data-hi="इन्द्रप्रस्थ, पय्यलूर, कोल्लेंगोड पोस्ट,<br>ज़िला पालक्काड, केरलम 678506">Indraprastha, Payyalur, Kollengode Post,<br>Palakkad Dist., Keralam 678506</address>
-    <p data-hi="अपनी प्रिय छोटी सुपुत्री के शुभ विवाह के पावन अवसर पर आपको सपरिवार पधारकर आशीर्वाद देने के लिए सादर आमंत्रित करते हैं">request the honour of your gracious presence and blessings with your family on the auspicious occasion of the marriage of our beloved younger daughter</p>
-    <div class="script big" data-hi="डॉ. के. एन. श्रीदेवी">Dr. <b class="ini">K N</b> Sridevi</div>
-    <div class="with" data-hi="संग">with</div>
-    <div class="script big" data-hi="डॉ. गोविन्द दांगी">Dr. Govind Dangi</div>
-    <h3 data-hi="सुपुत्र श्रीमती शकुन्तला एवं<br>श्री रामस्वरूप सिंह दांगी">S/o Mrs. Shakuntala and<br>Mr. Ramswaroop Singh Dangi</h3>
-    <address data-hi="गोविन्द भवन, हनुमान गंज, कुरवाई,<br>ज़िला विदिशा, मध्य प्रदेश 464224">Govind Bhawan, Hanuman Ganj, Kurwai,<br>Vidisha Dist., Madhya Pradesh 464224</address>
+    <p class="lead" data-ml="നിങ്ങളുടെ സ്നേഹവും അടുപ്പവും ഞങ്ങളുടെ ജീവിതം ധന്യമാക്കി">For having blessed our lives with the joy of knowing you</p>
+    <p data-ml="ഞങ്ങൾ">We</p>
+    <h3 data-ml="ശ്രീമതി മഞ്ജുള ബി. &amp;<br>ശ്രീ കെ. നാരായണൻ കുട്ടി">Mrs. Manjula B &amp;<br>Mr. K Narayanan Kutty</h3>
+    <address data-ml="ഇന്ദ്രപ്രസ്ഥം, പയ്യലൂർ, കൊല്ലങ്കോട് പോസ്റ്റ്,<br>പാലക്കാട് ജില്ല, കേരളം 678506">Indraprastha, Payyalur, Kollengode Post,<br>Palakkad Dist., Keralam 678506</address>
+    <p data-ml="ഞങ്ങളുടെ പ്രിയപ്പെട്ട ഇളയ മകളുടെ വിവാഹത്തിന്റെ ശുഭവേളയിൽ കുടുംബസമേതം വന്ന് വധൂവരന്മാരെ അനുഗ്രഹിക്കണമെന്ന് സ്നേഹപൂർവ്വം അഭ്യർത്ഥിക്കുന്നു">request the honour of your gracious presence and blessings with your family on the auspicious occasion of the marriage of our beloved younger daughter</p>
+    <div class="script big" data-ml="ഡോ. കെ. എൻ. ശ്രീദേവി">Dr. <b class="ini">K N</b> Sridevi</div>
+    <div class="with" data-ml="ഒപ്പം">with</div>
+    <div class="script big" data-ml="ഡോ. ഗോവിന്ദ് ഡാംഗി">Dr. Govind Dangi</div>
+    <h3 data-ml="ശ്രീമതി ശകുന്തളയുടെയും<br>ശ്രീ രാംസ്വരൂപ് സിംഗ് ഡാംഗിയുടെയും മകൻ">S/o Mrs. Shakuntala and<br>Mr. Ramswaroop Singh Dangi</h3>
+    <address data-ml="ഗോവിന്ദ് ഭവൻ, ഹനുമാൻ ഗഞ്ച്, കുർവായ്,<br>വിദിശ ജില്ല, മധ്യപ്രദേശ് 464224">Govind Bhawan, Hanuman Ganj, Kurwai,<br>Vidisha Dist., Madhya Pradesh 464224</address>
     <img class="kal" src="img/kalasham.webp" alt="">
   </div>
 </section>
@@ -231,7 +236,7 @@ setTimeout(done,6000)})();
 .bay{position:absolute;left:18.4%;right:18.4%;top:17%;bottom:5.6%;display:flex;flex-direction:column;overflow:hidden;border-radius:50% 50% 0 0/26% 26% 0 0;background:#77100F}
 .bay img{display:block;width:100%;height:79%;object-fit:cover}
 .bay figcaption{flex:1;padding:2.6cqi 2px 0;border-top:2px solid #F0C75E;background:linear-gradient(#8E1618,#640C0E);color:#FFE6A6;font-size:7.7cqi;line-height:1.3;white-space:nowrap;text-align:center}
-html:lang(hi) .bay figcaption{font-size:7.1cqi;line-height:1.6}
+html:lang(ml) .bay figcaption{font-size:5.3cqi;line-height:1.9}
 .gilt{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .amp2{font:400 54px/1 GV,cursive;color:var(--gold);margin:4px 0 -6px}
 @container (min-width:600px){.pair{grid-template-columns:1fr auto 1fr;align-items:center;column-gap:6px}.amp2{margin:0}}
@@ -244,7 +249,7 @@ html:lang(hi) .bay figcaption{font-size:7.1cqi;line-height:1.6}
 .card[aria-hidden=true]::before{opacity:0}
 .card img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;outline:1px solid #D9B25C;outline-offset:3px}
 .card figcaption{font-size:32px;line-height:1.3;padding:9px 0 9px;white-space:nowrap}
-html:lang(hi) .card figcaption{font-size:23px;line-height:1.8}
+html:lang(ml) .card figcaption{font-size:22px;line-height:1.85}
 .deckbar{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:30px}
 .deckbar button{width:52px;height:52px;border-radius:50%;border:2px solid #E9B949;background:linear-gradient(#A92225,#7E1012);color:#FFF1C2;font:400 30px/1 Mar,serif;cursor:pointer;box-shadow:0 8px 16px #5a1a0033}
 .dnum{min-width:62px;font:400 19px Mar,serif;font-variant-numeric:tabular-nums}
@@ -252,29 +257,29 @@ html:lang(hi) .card figcaption{font-size:23px;line-height:1.8}
 @media (prefers-reduced-motion:reduce){.card{transition:none}}
 </style>
 <section class="couple">
-  <h2 data-hi="वर-वधू">The bride and groom</h2>
+  <h2 data-ml="വധൂവരന്മാർ">The bride and groom</h2>
   <div class="pair">
     <figure class="portrait">
-      <div class="bay"><img src="img/photo/bride.webp" width="720" height="720" loading="lazy" style="object-position:42% 50%" alt="Dr. K N Sridevi, the bride"><figcaption class="script" data-hi="डॉ. के. एन. श्रीदेवी">Dr. K N Sridevi</figcaption></div>
+      <div class="bay"><img src="img/photo/bride.webp" width="720" height="720" loading="lazy" style="object-position:42% 50%" alt="Dr. K N Sridevi, the bride"><figcaption class="script" data-ml="ഡോ. കെ. എൻ. ശ്രീദേവി">Dr. K N Sridevi</figcaption></div>
       <img class="gilt" src="img/frame.webp" width="738" height="1141" loading="lazy" alt="">
     </figure>
     <span class="amp2" aria-hidden="true">&amp;</span>
     <figure class="portrait">
-      <div class="bay"><img src="img/photo/groom.webp" width="720" height="720" loading="lazy" style="object-position:48% 50%" alt="Dr. Govind Dangi, the groom"><figcaption class="script" data-hi="डॉ. गोविन्द दांगी">Dr. Govind Dangi</figcaption></div>
+      <div class="bay"><img src="img/photo/groom.webp" width="720" height="720" loading="lazy" style="object-position:48% 50%" alt="Dr. Govind Dangi, the groom"><figcaption class="script" data-ml="ഡോ. ഗോവിന്ദ് ഡാംഗി">Dr. Govind Dangi</figcaption></div>
       <img class="gilt" src="img/frame.webp" width="738" height="1141" loading="lazy" alt="">
     </figure>
   </div>
-  <h2 class="more" data-hi="साथ के पल">Moments together</h2>
-  <p class="how" data-hi="फ़ोटो को छुएँ या खिसकाएँ">Tap or swipe the photos</p>
+  <h2 class="more" data-ml="ഒന്നിച്ചുള്ള നിമിഷങ്ങൾ">Moments together</h2>
+  <p class="how" data-ml="ഫോട്ടോ തൊടൂ അല്ലെങ്കിൽ നീക്കൂ">Tap or swipe the photos</p>
   <div class="deck" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Photos of Sridevi and Govind">
-    <figure class="card"><img src="img/photo/garden.webp" width="760" height="950" loading="lazy" draggable="false" style="object-position:50% 30%" alt="Together under a tree"><figcaption class="script" data-hi="साथ-साथ">Side by side</figcaption></figure>
-    <figure class="card"><img src="img/photo/night.webp" width="760" height="950" loading="lazy" draggable="false" style="object-position:50% 30%" alt="Smiling together one evening"><figcaption class="script" data-hi="एक शाम">One evening</figcaption></figure>
-    <figure class="card"><img src="img/photo/bouquet.webp" width="760" height="950" loading="lazy" draggable="false" style="object-position:50% 30%" alt="Holding a bouquet together at a ceremony"><figcaption class="script" data-hi="फूलों के साथ">With flowers</figcaption></figure>
-    <figure class="card"><img src="img/photo/hills.webp" width="760" height="951" loading="lazy" draggable="false" style="object-position:50% 40%" alt="Standing together in the hills"><figcaption class="script" data-hi="पहाड़ों में">In the hills</figcaption></figure>
-    <figure class="card"><img src="img/photo/outing.webp" width="1024" height="682" loading="lazy" draggable="false" style="object-position:57% 50%" alt="Together on an outing"><figcaption class="script" data-hi="घूमने का दिन">A day out</figcaption></figure>
-    <figure class="card"><img src="img/photo/tilak.webp" width="760" height="951" loading="lazy" draggable="false" style="object-position:50% 40%" alt="The tilak at a ceremony"><figcaption class="script" data-hi="तिलक">The tilak</figcaption></figure>
-    <figure class="card"><img src="img/photo/lawn.webp" width="768" height="1024" loading="lazy" draggable="false" style="object-position:50% 30%" alt="On a sunny lawn"><figcaption class="script" data-hi="धूप में">In the sunshine</figcaption></figure>
-    <figure class="card"><img src="img/photo/cafe.webp" width="817" height="1024" loading="lazy" draggable="false" style="object-position:50% 30%" alt="At a cafe table"><figcaption class="script" data-hi="कैफ़े में">At the cafe</figcaption></figure>
+    <figure class="card"><img src="img/photo/garden.webp" width="760" height="950" loading="lazy" draggable="false" style="object-position:50% 30%" alt="Together under a tree"><figcaption class="script" data-ml="ഒരുമിച്ച്">Side by side</figcaption></figure>
+    <figure class="card"><img src="img/photo/night.webp" width="760" height="950" loading="lazy" draggable="false" style="object-position:50% 30%" alt="Smiling together one evening"><figcaption class="script" data-ml="ഒരു സായാഹ്നം">One evening</figcaption></figure>
+    <figure class="card"><img src="img/photo/bouquet.webp" width="760" height="950" loading="lazy" draggable="false" style="object-position:50% 30%" alt="Holding a bouquet together at a ceremony"><figcaption class="script" data-ml="പൂക്കളോടെ">With flowers</figcaption></figure>
+    <figure class="card"><img src="img/photo/hills.webp" width="760" height="951" loading="lazy" draggable="false" style="object-position:50% 40%" alt="Standing together in the hills"><figcaption class="script" data-ml="മലനിരകളിൽ">In the hills</figcaption></figure>
+    <figure class="card"><img src="img/photo/outing.webp" width="1024" height="682" loading="lazy" draggable="false" style="object-position:57% 50%" alt="Together on an outing"><figcaption class="script" data-ml="ഒരു യാത്രാദിനം">A day out</figcaption></figure>
+    <figure class="card"><img src="img/photo/tilak.webp" width="760" height="951" loading="lazy" draggable="false" style="object-position:50% 40%" alt="The tilak at a ceremony"><figcaption class="script" data-ml="തിലകം">The tilak</figcaption></figure>
+    <figure class="card"><img src="img/photo/lawn.webp" width="768" height="1024" loading="lazy" draggable="false" style="object-position:50% 30%" alt="On a sunny lawn"><figcaption class="script" data-ml="ഇളവെയിലിൽ">In the sunshine</figcaption></figure>
+    <figure class="card"><img src="img/photo/cafe.webp" width="817" height="1024" loading="lazy" draggable="false" style="object-position:50% 30%" alt="At a cafe table"><figcaption class="script" data-ml="കഫേയിൽ">At the cafe</figcaption></figure>
   </div>
   <div class="deckbar">
     <button type="button" class="prev" aria-label="Previous photo">‹</button>
@@ -308,9 +313,9 @@ lay()})();
 .homes .note{font-size:13px;color:#8A5A0E;margin-top:16px}
 </style>
 <section class="homes">
-  <h2 data-hi="दो घर, एक परिवार">Two homes, one family</h2>
+  <h2 data-ml="രണ്ട് വീടുകൾ, ഒരു കുടുംബം">Two homes, one family</h2>
   <figure class="home"><img src="img/kerala.webp" width="960" height="720" alt="Painting of paddy fields and a tiled house below misty hills in Palakkad">
-    <figcaption><b data-hi="कोल्लेंगोड, केरलम">Kollengode, Keralam</b><span data-hi="वधू का घर<br>श्रीमती मंजुला बी. एवं श्री के. नारायणन कुट्टी">The bride's home<br>Mrs. Manjula B &amp; Mr. K Narayanan Kutty</span></figcaption></figure>
+    <figcaption><b data-ml="കൊല്ലങ്കോട്, കേരളം">Kollengode, Keralam</b><span data-ml="വധുവിന്റെ വീട്<br>ശ്രീമതി മഞ്ജുള ബി. &amp; ശ്രീ കെ. നാരായണൻ കുട്ടി">The bride's home<br>Mrs. Manjula B &amp; Mr. K Narayanan Kutty</span></figcaption></figure>
   <svg class="knot" viewBox="0 0 120 104" aria-hidden="true">
     <g fill="none" stroke-linecap="round" stroke-width="4">
       <path d="M52 0C52 22 74 30 74 50S52 76 52 104" stroke="#A31C1E"/>
@@ -320,8 +325,8 @@ lay()})();
     <circle cx="60" cy="50" r="12" fill="#F29A1F" stroke="#C4700A" stroke-width="3" stroke-dasharray="3 3"/><circle cx="60" cy="50" r="6" fill="#F7B516"/>
   </svg>
   <figure class="home"><img src="img/betwa.webp" width="960" height="720" alt="Painting of sandstone steps, a chhatri and mustard fields beside the Betwa river">
-    <figcaption><b data-hi="कुरवाई, मध्य प्रदेश">Kurwai, Madhya Pradesh</b><span data-hi="बेतवा किनारे वर का घर<br>श्रीमती शकुन्तला एवं श्री रामस्वरूप सिंह दांगी">The groom's home, by the Betwa river<br>Mrs. Shakuntala &amp; Mr. Ramswaroop Singh Dangi</span></figcaption></figure>
-  <p class="note" data-hi="ये चित्र दोनों इलाक़ों की कलाकार की कल्पना हैं।">The paintings are an artist's impression of each region.</p>
+    <figcaption><b data-ml="കുർവായ്, മധ്യപ്രദേശ്">Kurwai, Madhya Pradesh</b><span data-ml="ബേത്വാ നദിക്കരയിലെ വരന്റെ വീട്<br>ശ്രീമതി ശകുന്തള &amp; ശ്രീ രാംസ്വരൂപ് സിംഗ് ഡാംഗി">The groom's home, by the Betwa river<br>Mrs. Shakuntala &amp; Mr. Ramswaroop Singh Dangi</span></figcaption></figure>
+  <p class="note" data-ml="ഓരോ പ്രദേശത്തെയും കുറിച്ചുള്ള ചിത്രകാരന്റെ ഭാവനയാണ് ഈ ചിത്രങ്ങൾ.">The paintings are an artist's impression of each region.</p>
 </section>
 
 <style>
@@ -353,18 +358,18 @@ lay()})();
 </style>
 <section class="reveal" id="reveal">
   <img class="frieze" src="img/frieze.webp" alt="">
-  <h2 data-hi="मुहूर्त देखने के लिए दीप जलाएँ">Light the lamp to see the muhurtham</h2>
+  <h2 data-ml="മുഹൂർത്തം കാണാൻ വിളക്ക് തെളിക്കൂ">Light the lamp to see the muhurtham</h2>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="lauOuter" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FF5A00" stop-opacity=".55"/><stop offset=".35" stop-color="#FF8A0A"/><stop offset=".72" stop-color="#FFC21E"/><stop offset="1" stop-color="#FF8A00"/></linearGradient>
 <symbol id="lauShape" viewBox="0 0 20 48"><path d="M10 0C10.6 9 18.5 21 18.5 32.5C18.5 40.5 14.8 45 10 45S1.500 40.500 1.500 32.500C1.500 21 9.4 9 10 0Z" fill="url(#lauOuter)"/><path d="M10 15C11 22 15 28.500 15 35.500C15 40.500 13 43.500 10 43.500S5 40.500 5 35.500C5 28.500 9 22 10 15Z" fill="#FFEF9A"/><path d="M10 27C11 31 13 34 13 37.500A3 4 0 0 1 7 37.500C7 34 9 31 10 27Z" fill="#FFFFF4"/><ellipse cx="10" cy="43" rx="3.800" ry="2.300" fill="#5B7BFF" opacity=".65"/><path d="M10 42V47" stroke="#3A1E08" stroke-width="1.800" stroke-linecap="round"/></symbol></defs></svg>
   <button id="lamp" aria-label="Light the lamp" aria-expanded="false">
     <span class="niche"><span class="lp"><img src="img/lamp_cut.webp" width="375" height="375" alt="Brass nilavilakku lamp"><i class="lau" style="left:44.6%;top:19.9%;--s:0.72;--d:0.80s"><svg viewBox="0 0 20 48"><use href="#lauShape"/></svg></i><i class="lau" style="left:55.75%;top:19.9%;--s:0.72;--d:0.96s"><svg viewBox="0 0 20 48"><use href="#lauShape"/></svg></i><i class="lau" style="left:33.9%;top:22.0%;--s:0.86;--d:0.48s"><svg viewBox="0 0 20 48"><use href="#lauShape"/></svg></i><i class="lau" style="left:66.1%;top:22.0%;--s:0.86;--d:0.64s"><svg viewBox="0 0 20 48"><use href="#lauShape"/></svg></i><i class="lau" style="left:40.9%;top:24.15%;--s:0.95;--d:0.16s"><svg viewBox="0 0 20 48"><use href="#lauShape"/></svg></i><i class="lau" style="left:59.1%;top:24.15%;--s:0.95;--d:0.32s"><svg viewBox="0 0 20 48"><use href="#lauShape"/></svg></i><i class="lau" style="left:50.4%;top:24.35%;--s:1.08;--d:0.00s"><svg viewBox="0 0 20 48"><use href="#lauShape"/></svg></i></span></span>
   </button>
-  <p class="hint" data-hi="दीप को छुएँ">Tap the lamp</p>
+  <p class="hint" data-ml="വിളക്കിൽ തൊടൂ">Tap the lamp</p>
   <div class="secret"><div>
-    <div class="date" data-hi="रविवार, 7 फ़रवरी 2027">Sunday, 7 February 2027</div>
-    <p data-hi="मुहूर्त: सुबह 10 से 11 बजे">Muhurtham 10 AM to 11 AM</p>
-    <div class="count" id="count"><div><b id="d">0</b><span data-hi="दिन">days</span></div><div><b id="h">0</b><span data-hi="घंटे">hours</span></div><div><b id="m">0</b><span data-hi="मिनट">mins</span></div><div><b id="s">0</b><span data-hi="सेकंड">secs</span></div></div>
+    <div class="date" data-ml="ഞായർ, 7 ഫെബ്രുവരി 2027">Sunday, 7 February 2027</div>
+    <p data-ml="മുഹൂർത്തം: രാവിലെ 10 മുതൽ 11 വരെ">Muhurtham 10 AM to 11 AM</p>
+    <div class="count" id="count"><div><b id="d">0</b><span data-ml="ദിവസം">days</span></div><div><b id="h">0</b><span data-ml="മണിക്കൂർ">hours</span></div><div><b id="m">0</b><span data-ml="മിനിറ്റ്">mins</span></div><div><b id="s">0</b><span data-ml="സെക്കൻഡ്">secs</span></div></div>
   </div></div>
 </section>
 
@@ -380,19 +385,19 @@ lay()})();
 .scroll .photo{border:3px solid #DDB04A;border-radius:140px 140px 10px 10px;aspect-ratio:4/3;object-fit:cover}
 </style>
 <section class="day">
-  <h2 data-hi="विवाह का दिन">The wedding day</h2>
+  <h2 data-ml="വിവാഹദിനം">The wedding day</h2>
   <article class="scroll">
     <img class="hang" src="img/toran.webp" alt="">
-    <h3 data-hi="मुहूर्त">Muhurtham</h3>
-    <b data-hi="सुबह 10 से 11 बजे">10 AM to 11 AM</b>
-    <p data-hi="रविवार, 7 फ़रवरी 2027<br>उत्तर गुरुवायूरप्पन मंदिर">Sunday, 7 February 2027<br>Uttara Guruvayurappan Temple</p>
+    <h3 data-ml="മുഹൂർത്തം">Muhurtham</h3>
+    <b data-ml="രാവിലെ 10 മുതൽ 11 വരെ">10 AM to 11 AM</b>
+    <p data-ml="ഞായർ, 7 ഫെബ്രുവരി 2027<br>ഉത്തര ഗുരുവായൂരപ്പൻ ക്ഷേത്രം">Sunday, 7 February 2027<br>Uttara Guruvayurappan Temple</p>
     <img class="art" src="img/kalasham.webp" alt="">
   </article>
   <article class="scroll">
     <img class="hang" src="img/toran.webp" alt="">
-    <h3 data-hi="प्रीतिभोज">Lunch</h3>
-    <b data-hi="मुहूर्त के बाद">After the muhurtham</b>
-    <p data-hi="कार्तियायनी ऑडिटोरियम,<br>मंदिर परिसर के भीतर">Karthiayani Auditorium,<br>inside the temple complex</p>
+    <h3 data-ml="സദ്യ">Lunch</h3>
+    <b data-ml="മുഹൂർത്തത്തിനു ശേഷം">After the muhurtham</b>
+    <p data-ml="കാർത്യായനി ഓഡിറ്റോറിയം,<br>ക്ഷേത്രവളപ്പിനുള്ളിൽ">Karthiayani Auditorium,<br>inside the temple complex</p>
     <img class="art photo" src="img/sadya.webp" width="500" height="375" alt="Painting of a wedding sadya served on a banana leaf">
   </article>
 </section>
@@ -412,10 +417,10 @@ lay()})();
 <section class="framed venue">
   <i class="pil l"></i><i class="pil r"></i>
   <div class="body">
-  <h2 data-hi="कहाँ पधारें">Where to come</h2>
+  <h2 data-ml="എത്തിച്ചേരേണ്ട സ്ഥലം">Where to come</h2>
   <div class="frame"><img src="img/temple.webp" alt="Painting of the temple entrance"></div>
-  <h3 data-hi="उत्तर गुरुवायूरप्पन मंदिर">Uttara Guruvayurappan Temple</h3>
-  <p data-hi="पॉकेट 3, मयूर विहार फेज़ 1,<br>दिल्ली 110091<br>नज़दीकी मेट्रो (पिंक लाइन):<br>श्री राम मंदिर मयूर विहार,<br>पुराना नाम: मयूर विहार पॉकेट 1">Pocket 3, Mayur Vihar Phase 1,<br>Delhi 110091<br>Nearest metro (Pink Line):<br>Shree Ram Mandir Mayur Vihar,<br>earlier called Mayur Vihar Pocket 1</p>
+  <h3 data-ml="ഉത്തര ഗുരുവായൂരപ്പൻ ക്ഷേത്രം">Uttara Guruvayurappan Temple</h3>
+  <p data-ml="പോക്കറ്റ് 3, മയൂർ വിഹാർ ഫേസ് 1,<br>ഡൽഹി 110091<br>അടുത്തുള്ള മെട്രോ (പിങ്ക് ലൈൻ):<br>ശ്രീ രാം മന്ദിർ മയൂർ വിഹാർ,<br>പഴയ പേര്: മയൂർ വിഹാർ പോക്കറ്റ് 1">Pocket 3, Mayur Vihar Phase 1,<br>Delhi 110091<br>Nearest metro (Pink Line):<br>Shree Ram Mandir Mayur Vihar,<br>earlier called Mayur Vihar Pocket 1</p>
   <figure class="mapbox"><svg class="map" viewBox="0 0 391 400" role="img" aria-label="Map showing the temple and lunch auditorium beside Sahakarita Marg, with Shree Ram Mandir Mayur Vihar metro station about 250 metres to the north">
 <rect width="391" height="400" fill="#FBEFC6"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -433,10 +438,10 @@ lay()})();
 <path d="M118 372L140 328" stroke="#96181A" stroke-width="2"/><path d="M290 349L274 325" stroke="#245C2C" stroke-width="2"/>
 <g stroke="#4A2C17" stroke-width="2" fill="none"><path d="M268 392v-5M268 392h98M366 392v-5"/></g>
 <text x="317" y="385" text-anchor="middle" font-size="12" fill="#4A2C17" >100 m</text>
-</svg><figcaption data-hi="मेट्रो सीधी रेखा में लगभग 250 मीटर दूर है। ब्लू लाइन का मयूर विहार - I लगभग 800 मीटर दूर है।<br><a href='https://www.openstreetmap.org/copyright' target='_blank' rel='noopener'>नक्शे का डेटा &copy; OpenStreetMap contributors</a>">The metro is about 250 m away in a straight line. Mayur Vihar - I on the Blue Line is about 800 m away.<br><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Map data &copy; OpenStreetMap contributors</a></figcaption></figure>
+</svg><figcaption data-ml="മെട്രോ സ്റ്റേഷൻ നേർരേഖയിൽ ഏകദേശം 250 മീറ്റർ അകലെയാണ്. ബ്ലൂ ലൈനിലെ മയൂർ വിഹാർ - I ഏകദേശം 800 മീറ്റർ അകലെ.<br><a href='https://www.openstreetmap.org/copyright' target='_blank' rel='noopener'>മാപ്പ് ഡാറ്റ &copy; OpenStreetMap contributors</a>">The metro is about 250 m away in a straight line. Mayur Vihar - I on the Blue Line is about 800 m away.<br><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">Map data &copy; OpenStreetMap contributors</a></figcaption></figure>
   <div class="btns">
-    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Uttara+Guruvayurappan+Temple+Mayur+Vihar+Phase+1+Delhi" data-hi="रास्ता देखें">Get directions</a>
-    <a class="btn alt" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sridevi+%26+Govind+Wedding&amp;dates=20270207T043000Z/20270207T053000Z&amp;details=Muhurtham+10-11+AM,+then+lunch+at+Karthiayani+Auditorium&amp;location=Uttara+Guruvayurappan+Temple,+Pocket+3,+Mayur+Vihar+Phase+1,+Delhi+110091" data-hi="कैलेंडर में जोड़ें">Add to calendar</a>
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Uttara+Guruvayurappan+Temple+Mayur+Vihar+Phase+1+Delhi" data-ml="വഴി കാണുക">Get directions</a>
+    <a class="btn alt" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sridevi+%26+Govind+Wedding&amp;dates=20270207T043000Z/20270207T053000Z&amp;details=Muhurtham+10-11+AM,+then+lunch+at+Karthiayani+Auditorium&amp;location=Uttara+Guruvayurappan+Temple,+Pocket+3,+Mayur+Vihar+Phase+1,+Delhi+110091" data-ml="കലണ്ടറിൽ ചേർക്കുക">Add to calendar</a>
   </div>
   </div>
 </section>
@@ -450,9 +455,9 @@ lay()})();
 </style>
 <section class="meet">
   <img class="frieze" src="img/frieze.webp" alt="">
-  <h2 data-hi="मंडप में मिलेंगे">See you at the mandapam</h2>
+  <h2 data-ml="മണ്ഡപത്തിൽ കാണാം">See you at the mandapam</h2>
   <img class="mandap" src="img/mandapam.webp" width="800" height="600" alt="Painting of a flower decked Kerala mandapam beside the backwaters">
-  <p class="nums"><span data-hi="किसी भी सहायता के लिए वरद श्री विनय को फ़ोन करें">For any help, call Varadh Sree Vinay</span><br><a href="tel:+918742981001">87429 81001</a><a href="tel:+919158817292">91588 17292</a><a href="tel:+919968376127">99683 76127</a></p>
+  <p class="nums"><span data-ml="സഹായത്തിന് വരദ് ശ്രീ വിനയിനെ വിളിക്കുക">For any help, call Varadh Sree Vinay</span><br><a href="tel:+918742981001">87429 81001</a><a href="tel:+919158817292">91588 17292</a><a href="tel:+919968376127">99683 76127</a></p>
 </section>
 
 <style>
@@ -473,8 +478,8 @@ lay()})();
 <circle cx="75" cy="75" r="51" fill="none" stroke="#5E0C0F" stroke-width="5" opacity=".55"/>
 <circle cx="75" cy="75" r="46" fill="none" stroke="#F3C76A" stroke-width="1.4" stroke-dasharray="1 5" stroke-linecap="round"/>
 <text x="75" y="88" text-anchor="middle" font-family="GV,cursive" font-size="42" fill="#FFE3A0">S &amp; G</text></svg>
-    <div class="script" data-hi="श्रीदेवी &amp; गोविन्द">Sridevi &amp; Govind</div>
-    <p data-hi="आपकी उपस्थिति और आशीर्वाद की प्रतीक्षा रहेगी।">We look forward to your presence and blessings.</p>
+    <div class="script" data-ml="ശ്രീദേവി &amp; ഗോവിന്ദ്">Sridevi &amp; Govind</div>
+    <p data-ml="നിങ്ങളുടെ സാന്നിധ്യവും അനുഗ്രഹവും പ്രതീക്ഷിക്കുന്നു.">We look forward to your presence and blessings.</p>
   </div>
   <img class="t" src="img/temple.webp" alt="">
 </section>
@@ -523,9 +528,10 @@ h2{font-size:36px}
 .end .seal{width:170px}
 .end .script{font-size:60px}
 .end img.t{max-width:430px;margin-left:auto;margin-right:auto;-webkit-mask:linear-gradient(transparent,#000 14%),linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(transparent,#000 14%) intersect,linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-html:lang(hi) .hero h1{font-size:clamp(36px,4.6vw,52px)}
-html:lang(hi) .invite .big{font-size:44px}
-html:lang(hi) .end .script{font-size:48px}
+html:lang(ml) h2{font-size:30px}
+html:lang(ml) .hero h1{font-size:clamp(30px,3.6vw,42px)}
+html:lang(ml) .invite .big{font-size:38px}
+html:lang(ml) .end .script{font-size:42px}
 }
 </style>
 </main>
@@ -547,14 +553,14 @@ const drizzle=calm?0:setInterval(()=>{if(!document.hidden)petal(0)},900);
 let opened=false;
 $('cover').onclick=()=>{if(opened)return;opened=true;clearInterval(drizzle);const T=document.querySelector('.cv-temple'),s=T.parentElement.getBoundingClientRect(),d=T.querySelector('.doors').getBoundingClientRect(),z=Math.min(.94*s.width/d.width,.96*s.height/d.height);T.style.transform=`translate(${s.left+s.width/2-d.left-d.width/2}px,${s.top+s.height/2-d.top-d.height/2}px) scale(${z})`;$('cover').classList.add('open');document.body.style.overflow='';mb.style.display='block';music(true);setTimeout(()=>{$('cover').classList.add('gone');shower(30);if(!calm)setInterval(()=>{if(!document.hidden)petal(0)},1400)},calm?0:4200)};
 $('lamp').onclick=()=>{if($('reveal').classList.contains('lit'))return;$('reveal').classList.add('lit');$('lamp').setAttribute('aria-expanded','true');shower(30)};
-const isHi=()=>document.documentElement.lang==='hi';
+const isMl=()=>document.documentElement.lang==='ml';
 const target=Date.parse('2027-02-07T10:00:00+05:30');
-function tick(){const t=Math.floor((target-Date.now())/1000);if(t<=0){$('count').textContent=isHi()?'शुभ मुहूर्त आ गया है।':'The muhurtham has arrived.';return}$('d').textContent=Math.floor(t/86400);$('h').textContent=Math.floor(t%86400/3600);$('m').textContent=Math.floor(t%3600/60);$('s').textContent=t%60}
+function tick(){const t=Math.floor((target-Date.now())/1000);if(t<=0){$('count').textContent=isMl()?'ശുഭമുഹൂർത്തം എത്തി.':'The muhurtham has arrived.';return}$('d').textContent=Math.floor(t/86400);$('h').textContent=Math.floor(t%86400/3600);$('m').textContent=Math.floor(t%3600/60);$('s').textContent=t%60}
 tick();setInterval(tick,1000);
-const words=[...document.querySelectorAll('[data-hi]')];words.forEach(e=>e.dataset.en=e.innerHTML);
-function setLang(l){document.documentElement.lang=l;words.forEach(e=>e.innerHTML=e.dataset[l]);$('lang').textContent=l==='hi'?'English':'हिन्दी';$('lang').lang=l==='hi'?'en':'hi';try{localStorage.setItem('lang',l)}catch(e){}tick()}
-$('lang').onclick=()=>setLang(isHi()?'en':'hi');
-try{if(localStorage.getItem('lang')==='hi')setLang('hi')}catch(e){}
+const words=[...document.querySelectorAll('[data-ml]')];words.forEach(e=>e.dataset.en=e.innerHTML);
+function setLang(l){document.documentElement.lang=l;words.forEach(e=>e.innerHTML=e.dataset[l]);$('lang').textContent=l==='ml'?'English':'മലയാളം';$('lang').lang=l==='ml'?'en':'ml';try{localStorage.setItem('lang',l)}catch(e){}tick()}
+$('lang').onclick=()=>setLang(isMl()?'en':'ml');
+try{if(localStorage.getItem('lang')==='ml')setLang('ml')}catch(e){}
 </script>
 </body>
 </html>
